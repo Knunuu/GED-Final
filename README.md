@@ -11,4 +11,5 @@ the factory is for the enemies, there are 2 enemies currently.
 the factory decides which enemy spawns, how many spawn in a row, and at what apart.
 the spawner chooses a random factory it is given, and spawns that in a row, up to 3 times.
 
-
+the game manager listens to the player if they die (broken replaced with singleton) and reloads the scene.
+it also updates lives text and keeps track of death
