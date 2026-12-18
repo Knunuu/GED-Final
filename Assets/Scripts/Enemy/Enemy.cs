@@ -4,7 +4,12 @@ using System.Collections;
 public class Enemy : MonoBehaviour
 {
     private float moveDistance = 0.5f;
-    private float moveInterval = 0.5f;
+    private float moveInterval = 1f;
+
+    public virtual void Start()
+    {
+        StartCoroutine(Move());
+    }
 
     private IEnumerator Move()
     {
@@ -18,6 +23,15 @@ public class Enemy : MonoBehaviour
 
     private void OnTriggerEnter(Collider collider)
     {
-        Destroy(gameObject);
+        if (collider.gameObject.CompareTag("Player"))
+        {
+            Destroy(gameObject);
+            Debug.Log("Player hit an enemy");
+        }
+
+        if (collider.gameObject.CompareTag("Ground"))
+        {
+            Destroy(gameObject);
+        }
     }
 }

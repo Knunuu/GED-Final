@@ -45,9 +45,10 @@ GameObject:
   - component: {fileID: 8829589108671172198}
   - component: {fileID: 3729499324704849576}
   - component: {fileID: 8442247991179505900}
+  - component: {fileID: 842753502178521908}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -116,9 +117,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e7f470e9338daf4da40b7f8ce58f7c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerShoot
-  projectile: {fileID: 1007324870248787848, guid: 966eadadfa0b1ea44a4082df1b891817, type: 3}
   cooldown: 0.25
   spawnLocation: {fileID: 4084533281950621011}
+--- !u!54 &842753502178521908
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3984792852026013001}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 1
 --- !u!1 &5590490248568545614
 GameObject:
   m_ObjectHideFlags: 0

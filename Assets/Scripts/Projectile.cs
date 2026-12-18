@@ -27,4 +27,26 @@ public class Projectile : MonoBehaviour
 
         direction = new Vector3(0f, moveDirection, 0f);
     }
+
+    private void OnTriggerEnter(Collider collider)
+    {
+
+        if (collider.gameObject.CompareTag("Player") && !isPlayerTeam)
+        {
+            //player loses life
+            Debug.Log("Player got hit");
+            gameObject.SetActive(false);
+        }
+
+        if (collider.gameObject.CompareTag("Enemy") && isPlayerTeam)
+        {
+            Destroy(collider.gameObject);
+            gameObject.SetActive(false);
+        }
+
+        if (collider.gameObject.CompareTag("Ground"))
+        {
+            gameObject.SetActive(false);
+        }
+    }
 }
