@@ -25,8 +25,8 @@ public class Enemy : MonoBehaviour
     {
         if (collider.gameObject.CompareTag("Player"))
         {
+            Player.Instance.TakeDamage();
             Destroy(gameObject);
-            Debug.Log("Player hit an enemy");
         }
 
         if (collider.gameObject.CompareTag("Ground"))

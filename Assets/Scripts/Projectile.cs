@@ -33,8 +33,7 @@ public class Projectile : MonoBehaviour
 
         if (collider.gameObject.CompareTag("Player") && !isPlayerTeam)
         {
-            //player loses life
-            Debug.Log("Player got hit");
+            Player.Instance.TakeDamage();
             gameObject.SetActive(false);
         }
 

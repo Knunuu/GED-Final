@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using TMPro;
 
 public class GameManager : MonoBehaviour
 {
@@ -8,6 +9,7 @@ public class GameManager : MonoBehaviour
     private int lives = 3;
 
     [SerializeField] GameObject gameOverUi;
+    [SerializeField] TextMeshProUGUI livesTxt;
 
     private void Awake()
     {
@@ -20,12 +22,20 @@ public class GameManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
+
+        SubscribeToPlayer();
     }
 
     private void LoseLife()
     {
         lives--;
 
+        livesTxt.text = "LIVES: " + lives.ToString();
+        ChangeMode();
+    }
+
+    private void ChangeMode()
+    {
         if (lives <= 0)
         {
             GameOver();

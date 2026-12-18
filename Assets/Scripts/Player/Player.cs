@@ -19,7 +19,12 @@ public class Player : MonoBehaviour
         }
     }
 
-    public void Death()
+    public void TakeDamage()
+    {
+        Death();
+    }
+
+    private void Death()
     {
         Debug.Log("Player Died");
         //death animation

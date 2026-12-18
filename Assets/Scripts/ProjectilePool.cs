@@ -28,7 +28,7 @@ public class ProjectilePool : MonoBehaviour
     {
         for (int i = 0; i < objectPool.Length; i++)
         {
-            objectPool[i] = Instantiate(progectilePrefab).GetComponent<Projectile>();
+            objectPool[i] = Instantiate(progectilePrefab, this.transform).GetComponent<Projectile>();
             objectPool[i].gameObject.SetActive(false);
         }
     }

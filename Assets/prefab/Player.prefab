@@ -43,6 +43,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8580333489693123901}
   - component: {fileID: 8829589108671172198}
+  - component: {fileID: 9180009340739985196}
   - component: {fileID: 3729499324704849576}
   - component: {fileID: 8442247991179505900}
   - component: {fileID: 842753502178521908}
@@ -91,6 +92,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &9180009340739985196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3984792852026013001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cfeb2e697318d0488c2cbf1fa3ae314, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player
 --- !u!114 &3729499324704849576
 MonoBehaviour:
   m_ObjectHideFlags: 0
